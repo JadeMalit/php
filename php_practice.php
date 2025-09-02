@@ -155,23 +155,23 @@
 
     // echo is_numeric($c), "<br>";
 
-     $a = "Jade"; //string        
-        $b = 5; //int
-        $c = 3.1; //float
-        $d = true; //bool
-        $e = [1, 2 ,3]; //array
-        $f = new stdClass(); //object
-        $g = null; //null
-        $h = fopen("php_practice.php", "r"); //resources
-        //int
-        // $a =  (int) $a;
-        // $b = (int)$b;
-        // $c = (int)$c;
-        // $d =(int) $d;
-        // $e = (int)$e;
-        // $f = $f;
-        // $g =(int) $g;
-        // $h =(int) $h;
+    //  $a = "Jade"; //string        
+    //     $b = 5; //int
+    //     $c = 3.1; //float
+    //     $d = true; //bool
+    //     $e = [1, 2 ,3]; //array
+    //     $f = new stdClass(); //object
+    //     $g = null; //null
+    //     $h = fopen("php_practice.php", "r"); //resources
+    //     //int
+    //      $a =  (int) $a;
+    //      $b = (int)$b;
+    //      $c = (int)$c;
+    //      $d =(int) $d;
+    //     $e = (int)$e;
+    //     $f = $f;
+    //     $g =(int) $g;
+    //    $h =(int) $h;
 
         //string
         // $a = (string) $a;
@@ -233,6 +233,176 @@
         // var_dump($h);
         // echo "<br>";
 
+
+        //php math------------------------------------------------------
+
+
+    // echo pi(), "<br>";
+
+    // $minNumbuner = min(2,5,10,15,20);
+    // echo $minNumbuner, "<br>";
+    // $maxNumbuner = max(2,5,10,15,20);;
+    // echo $maxNumbuner,"<br>";
+
+    // $num = 5;
+    // echo abs($num),"<br>";
+
+    // $sqrt = sqrt(9);
+    // echo $sqrt,"<br>";
+
+    // $rounded = round(3.49,1);   
+    // echo $rounded, "<br>";    
+
+    // echo PHP_INT_MAX, "<br>";
+    // echo PHP_INT_MIN, "<br>";
+    // echo rand();
+
+    // echo rand(5, 30),"<br>";
+
+     // php constant
+        // define("Num9", 20);
+        // $x = 5;
+
+        // function test(){
+
+        //  echo Num9;
+        // }
+
+        // test();
+
+
+        //php operator
+        //arithmitic
+
+        //addition + sum
+        // echo 6 + 5 + 90, "<br>";
+
+        // //subtract - difference
+        //  echo 7 - 7 - 10, "<br>";
+
+        //  echo 7 - 2 + 90 , "<br>";
+
+        //  // multiplication * product
+        //   echo 6 * 8 * 9 , "<br>";
+
+        //   //division / quotient
+        //    echo 6 / 8  , "<br>";
+
+        //     echo 6 / 2 * 2 , "<br>";
+
+        //     echo 13 + 6 / 2 * 2 , "<br>";
+
+        // //modulus
+        // echo 5 % 2, "<br>";
+
+        // //exponent
+        // echo 6 ** 2;
+
+        //assignment
+        // $x = 5;
+
+        // +=
+        // -=
+        // /=
+        // *=
+        // %=
+
+        //$x = $x + 10;
+        // $x += 10;
+
+        // echo $x;
+
+        //comparison
+
+        //==
+        // var_dump(6 == "6");
+
+        // // === identical
+        // var_dump(6 === "6");
+
+        //    // === identical
+        // var_dump(100 != 99);
+
+
+        //    // !==
+        // var_dump(100 !== 100);
+
+        // // >
+        // // >=
+        // var_dump(6 >= 4);
+
+        // // <
+        // // <=
+        // var_dump(6 <= 7);
+
+        // // <=>
+        // echo 1  <=> 1;
+
+
+        //++ increment
+        //  $x = 5;
+        // //PRE - increment
+   
+        // echo ++ $x, "<br>";
+
+
+        //  $y = 5;
+        // //POST - increment
+        // echo  $y++, "<br>";
+        // echo  $y, "<br>";
+
+        // // -- decrement
+
+        //   $x = 5;
+        // //PRE - decrement
+   
+        // echo -- $x, "<br>";
+
+
+        //  $y = 5;
+        // //POST - decrement
+        // echo  $y--, "<br>";
+        // echo  $y, "<br>";
+
+   
+        // logical
+
+        // and &&
+        // var_dump(true and true); //true
+        //  echo  "<br>";
+        // var_dump(6 == "6" && 6 > 9); //false
+        //  echo  "<br>";
+
+        // // or ||
+        // var_dump(false or false); //false
+        // echo  "<br>";
+        // var_dump(6 == "6" || 6 > 9); //true
+        //  echo  "<br>";
+
+
+        //  // xor
+        //   var_dump(true xor false); //true
+        // echo  "<br>";
+        //  var_dump(6 == "6" xor 6 > 9); //true
+        //  echo  "<br>";
+
+        //  // !
+        //   var_dump(!false); //true
+        // echo  "<br>";
+        //  var_dump(!(6 == "6") ); //false
+        //  echo  "<br>";
+
+
+        // string operator
+        echo "Hello " . "World!";
+
+        $x = "Hello";
+        $x = $x . "World!";
+       
+        $x .= "World!";
+
+    
     ?>
+
 </body>
 </html>
